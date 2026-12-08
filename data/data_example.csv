@@ -1,0 +1,51 @@
+fecha_sk,categoria_sk,id_publicacion,titulo,marca,vendedor,precio_actual,precio_anterior,ahorro_absoluto,descuento_pct_anunciado,es_full,envio_gratis,tiene_msi,en_stock
+20261119,2,MLM2018978281,Smartwatch Mobo Knock Negro para Contestar Llamadas y Asistente de Voz con Resistencia al Agua,Otra / Genérica,Mobo Tienda oficial,449.25,599,149.75,25,true,true,false,true
+20261127,2,MLM2038221307,"Smartwatch Iowodo BVR50 de 1.85"" con Llamadas Bluetooth para Android y iOS",Otra / Genérica,Vendedor Independiente,387,739.18,352.18,47,true,true,false,true
+20261127,2,MLM2074883947,Smartwatch Isdewatch T500 Ultimate Serie 9 Negro con Asistente de Voz para Android y iOS,Otra / Genérica,Isdewatch Tienda oficial,166.09,195,28.91,14,true,true,false,true
+20261127,2,MLM2078836817,"Reloj Inteligente Smartwatch Blackview W60 para Hombre Militar con Linterna y Brújula de 2.1"" Llamada Larga Duración Batería de 900mAh Marco de Metal Smart Watch Hombre Bluetooth Resistente Al Agua",Otra / Genérica,Vendedor Independiente,533,1244.95,711.95,57,true,true,false,true
+20261127,4,MLM2352759681,"Laptop HP 250 G10 Intel Core i3 N305 16GB 256GB SSD 15.6"" W11 Teclado Español Mouse DXT Ideal para Estudiante y Oficina",Hp,DECME STORE Tienda oficial,10499,12999,2500,19,true,true,false,true
+20261119,3,MLM2545412825,Tablet Ghia A8 Book 8 Pulgadas 4gb Ram 64gb 2 Camaras Wifi Bluetooh Color Negro,Otra / Genérica,Ghia Tienda oficial,1249,null,0,null,true,true,false,true
+20261119,1,MLM2576034221,Nothing Phone (3a) Lite Teléfono 5g Smartphone 8gb Ram 256gb Rom 6.77'' Amoled Pantalla 120hz 3000nits Triples Cámaras 50mp 4k Chatgpt Ia Essential Color Blanco,Otra / Genérica,NOTHING TECH Tienda oficial,5093,11653.15,6560.15,56,true,true,true,true
+20261127,3,MLM2596053603,Tablets 10.1'' Android 12 Hd Ips 10 Core 8gb Ram +256gb Rom Con 5g/2.4g Wifi 10000 Mah Bluetooth Y Ranura Para Tarjeta Sim Color Dorado,Otra / Genérica,Vendedor Independiente,1318,1998,680,34,true,true,false,true
+20261127,3,MLM2596891511,"Tablet SUAAT S10 Android 15 con Gemini AI, 30GB RAM y 128GB",Otra / Genérica,Vendedor Independiente,1689,3930,2241,57,true,true,false,true
+20261119,3,MLM2632338719,"Tablet Android 15 de 10.1"" con 20 GB RAM y 128 GB, Teclado, Mouse y Funda Wifi 2.4g/5g Bluetooth 5.0",Otra / Genérica,Vendedor Independiente,1595,4500,2905,64,true,true,false,true
+20261119,3,MLM2633707461,"Tablet Apple iPad 8th generation 10.2"" Color Plata - Excelente (Reacondicionado)",Apple,Vendedor Independiente,2658,2921,263,9,true,true,false,true
+20261119,1,MLM2678817687,Celular Huawei Nova 13 Pro | 12+512gb Dual Sim Verde,Huawei,CompuDeal Tienda oficial,7759,19999,12240,61,true,true,false,true
+20261119,2,MLM2699522239,"Smartwatch Filwans GTS con Pantalla AMOLED de 2.01"" y Llamadas Bluetooth",Otra / Genérica,Vendedor Independiente,499,832,333,40,true,true,true,true
+20261119,3,MLM2708588653,"Galaxy Tab A11, 64 GB, 4 GB de RAM, pantalla de 8,7 Color Gris",Galaxy,Vendedor Independiente,2239,2999,760,25,true,true,false,true
+20261119,1,MLM2742779861,Smartphone Lanix M1 32gb/3gb Ram Azul (11820),Otra / Genérica,Vendedor Independiente,1099,null,0,null,false,true,false,true
+20261119,2,MLM2748605437,"Smartwatch Huawei Band 11 Caja de Polímeros Durables, Gran Pantalla de 1.62"", Monitoreo de Sueño, Bienestar Emocional, Negro",Huawei,Huawei Tienda oficial,664.77,999,334.23,33,true,true,false,true
+20261119,2,MLM2834968140,"Reloj Inteligente Vorago SW-505 Smartwatch AMOLED 1.43” 466×466, Llamadas Bluetooth 5.3, SpO2, IP67, Android iOS",Otra / Genérica,Vorago Tienda oficial,857.99,null,0,null,true,true,false,true
+20261119,1,MLM2837936299,Smartphone Realme 14t 256gb 8gb lila,Realme,NAMASTEC Tienda oficial,4238,5999,1761,29,true,true,false,true
+20261119,1,MLM2850913025,Celular Blackview Fort Ram 18GB ROM 256 GB 2 TB TF Celulares Robusto Ip68 IP69K protection Android 15 Batería 10000 mAh Gemini Ai Nfc Dual Sim smartphone,Otra / Genérica,Blackview Tienda oficial,3395,6370.88,2975.88,46,true,true,true,true
+20261119,2,MLM2959304699,Smartwatch HUAWEI Watch Fit 5 Negro,Huawei,Kritech Tienda oficial,2212,3199,987,30,true,true,false,true
+20261127,2,MLM2980090345,"Smartwatch Blackview R50 Rosa de 1.85"" para Llamadas y Deporte",Otra / Genérica,Vendedor Independiente,374,800,426,53,true,true,false,true
+20261119,2,MLM2993015305,Smartwatch Xiaomi Watch S5 de 46 mm con GPS y Bluetooth Negro,Xiaomi,Xiaomi Tienda oficial,2618,3599,981,27,true,true,true,true
+20261119,4,MLM3009965079,"Laptop Lenovo IdeaPad Slim 3 de 15.3"" Táctil con Intel Core i5, 16 GB RAM y 512 GB SSD",Lenovo,Aindi Mexico Tienda oficial,14999,null,0,null,true,true,false,true
+20261119,4,MLM3092069427,"Laptop HP 240 G10 de 14"", Intel® Core™ i5, 8GB RAM, 512GB SSD, Windows 11 Home , color gris",Hp,Vendedor Independiente,10499,null,0,null,true,true,true,true
+20261119,2,MLM3160671403,"Smartwatch Isdewatch A9 con Pantalla de 1.83"" Táctil Morado para Android y iOS",Otra / Genérica,Isdewatch Tienda oficial,278.02,399,120.98,30,true,true,false,true
+20261119,4,MLM3364056145,"Surface Pro 7, I3, 4 Ram Y 128 Ssd Ultra Portátil (Reacondicionado)",Otra / Genérica,TEC4YOU Tienda oficial,4463,6900,2437,35,true,true,true,true
+20261119,2,MLM3393942339,SmartWatch Xiaomi Redmi Watch 6 Lite Amoled Negro,Xiaomi,Xiaomi Tienda oficial,1066,2199,1133,51,true,true,false,true
+20261119,3,MLM3498212534,"XPPen Magic Drawing Pad, Tableta 12 Pulgadas de Sistema Android, Color Azul Marino",Otra / Genérica,Vendedor Independiente,8959,11945.4,2986.4,25,true,true,false,true
+20261119,4,MLM3500477805,Laptop Asus Vivobook S16 Ryzen 5 16gb 512gb Verde,Asus,Asus Tienda oficial,16999,33199,16200,48,true,true,true,true
+20261127,1,MLM3508086567,"Celular Realme P4 Lite 4gb 128gb Smartphone 6600mAh Batería Titán 120 HZ 6.8"" Pantalla AI Gaming Partner Protección ArmorShell Violeta",Realme,Realme Tienda oficial,2870,8569,5699,66,true,true,true,true
+20261119,3,MLM3532860291,"Tablet Honor Pad X7 8.7"" 4gb Ram 128gb Rom Space Gray",Honor,Vendedor Independiente,2511,4499,1988,44,true,true,true,true
+20261119,4,MLM3579035317,Laptop Hp Probook 650 G8 I5 11va 8ram 256ssd Fhd Empresarial (Reacondicionado),Hp,Vendedor Independiente,5749,10000,4251,42,true,true,true,true
+20261119,1,MLM3579097605,Samsung Galaxy A36 5g 128 Gb 6 Gb Ram Negro,Samsung,GC Móvil Tienda oficial,5399,5999,600,10,true,true,true,true
+20261119,2,MLM3609866300,Smartwatch Isdewatch T900 Pro Max Blanco con Llamadas y Notificaciones para Android y iOS,Otra / Genérica,Isdewatch Tienda oficial,131.28,202,70.72,35,true,true,false,true
+20261119,1,MLM3628973219,"Smartphone Xiaomi Poco F9 Ultra 5g Rojo Dual Sim, 16 Gb Ram + 512 Gb",Xiaomi,POCO Tienda oficial,17229,26429,9200,34,true,true,true,true
+20261119,1,MLM3651800883,"vivo X500 Pro Max Negro 12GB RAM + 512GB, RAM Expandible 24GB, Cámara ZEISS 200MP Gran Angular + Periscópica, AMOLED, Batería 7800mAh FlashCharge, IP68/IP69, Dual SIM, NFC",Vivo,VIVO Tienda oficial,34999,null,0,null,true,true,true,true
+20261119,3,MLM3655895371,Tableta Xiaomi Pad 7 Grey De 8 Gb De Ram Y 256 Gb De Rom,Xiaomi,POCO Tienda oficial,6899,8799,1900,21,true,true,true,true
+20261119,3,MLM3661376245,"Tablet TABWEE T90 Android 16 Gemini Ai 24 GB de RAM + 128 GB ROM 11"" FHD 120Hz, Netflix HD Widevine L1, 8000mAh, WiFi 5G, Bluetooth 5.0, teclado + ratón + lápiz, caja protectora",Otra / Genérica,Vendedor Independiente,2226,5058.92,2832.92,55,true,true,false,true
+20261119,1,MLM3672077399,Xiaomi 11 Ultra 12gb 256gb White Versión Sin Accesorios Unlocked Smartphone 6.81  2k 120hz Amoled Snapdragon 888 50mp Ois Camera 67w Wireless Charge,Xiaomi,Vendedor Independiente,6852,11112,4260,38,true,true,true,true
+20261127,4,MLM3681258541,Laptop HP N150 4GB RAM 128GB UFS 14” 14-ep2112wm Azul,Hp,NUVITU Tienda oficial,4949,9999,5050,50,true,true,false,true
+20261127,4,MLM3681271393,Laptop HP N150 4GB RAM 128GB UFS 14” 14-ep2111wm Rosa,Hp,NUVITU Tienda oficial,4949,9999,5050,50,true,true,false,true
+20261119,1,MLM3693692095,"Smartphone Motorola Edge 70 Fusion 5g, 256 GB, 24 GB (8 GB de Ram + 16 GB de Ram Boost), cámara Sony Lytia 710 de 50 MP, pantalla Extreme Amoled de 144 Hz de 1,5 K, color morado",Motorola,Fabrica Directo Tienda oficial,7399,null,0,null,true,true,true,true
+20261119,1,MLM3695510067,Redmagic 12 Pro Smartphone 16gb Ram 512gb Rom Gaming Celular Cpu Snapdragon 8 Elite Extreme Gen 6 Bateria 8400mah Pantalla 185hz 1.5k Amoled Ip69,Redmagic,REDMAGIC Tienda oficial,24631,49448.4,24817.4,50,true,true,true,true
+20261119,3,MLM3730659883,iPad 9 Generacion Wifi 64gb Space Gray - Excelente (Reacondicionado),Ipad,Vendedor Independiente,3799,null,0,null,true,true,true,true
+20261119,2,MLM3731307689,Smartwatch Playzoom  4 Go Kids,Otra / Genérica,Vendedor Independiente,529,null,0,null,false,true,true,true
+20261119,4,MLM3753283645,"Dell Latitude 7420 Intel Core i7-1185G7, 16GB RAM, 256GB SSD, 14"" Full HD 1080p, Windows 11 Pro, gráficos Intel Iris Xe - Excelente (Reacondicionado)",Dell,Vendedor Independiente,6798,7390,592,8,true,true,false,true
+20261119,2,MLM3754672391,Smartwatch Deportivo Moda Llamadas Bluetooth Pantalla 1.88,Otra / Genérica,Vendedor Independiente,294.28,445.96,151.68,34,false,false,false,true
+20261119,2,MLM3762981746,Smartwatch mujer deportivo Lige Rosa Reloj Inteligente Llamada Bluetooth Asistente De Voz Smart watch Sueño Presión Arterial Monitoreo Smartband Impermeable Android Ios y Doble Correa,Otra / Genérica,Vendedor Independiente,354.22,773.56,419.34,54,true,true,false,true
+20261119,2,MLM3775081225,Pulsera Inteligente Xiaomi Smart Band 11 Mystic Rose,Xiaomi,Xiaomi Tienda oficial,999,1299,300,23,true,true,false,true
+20261119,3,MLM3785678129,"Tablet 10.1 Android 15 16GB RAM+512GB ROM+1tbtf Tableta 2 en 1 2026 Dual Sim 8000mah Octa-core T606 10.1'' FULL Hd Wifi6 Con Teclado Mouse Funda Y Lápiz, Newest Tablet Widevine L1,Bluetooth 5.0,Gris",Otra / Genérica,Vendedor Independiente,1526,1852,326,17,true,true,false,true

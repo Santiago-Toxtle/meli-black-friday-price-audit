@@ -1,0 +1,11 @@
+# Databricks notebook source
+# MAGIC %sql
+# MAGIC CREATE CATALOG IF NOT EXISTS meli_project;
+# MAGIC USE CATALOG meli_project;
+# MAGIC
+# MAGIC CREATE SCHEMA IF NOT EXISTS landing;
+# MAGIC CREATE SCHEMA IF NOT EXISTS bronze;
+# MAGIC CREATE SCHEMA IF NOT EXISTS silver;
+# MAGIC CREATE SCHEMA IF NOT EXISTS gold;
+# MAGIC
+# MAGIC CREATE VOLUME IF NOT EXISTS meli_project.landing.meli_raw_files;
