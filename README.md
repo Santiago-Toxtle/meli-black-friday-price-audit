@@ -44,6 +44,8 @@ meli-black-friday-price-audit/
 ├── img/
 │   ├── Arquitectura_meli_project.png
 │   └── Pipeline.png
+├── schema/
+│    └── schema_powerBI.png
 └── data/
     └── sample.csv
 ```
