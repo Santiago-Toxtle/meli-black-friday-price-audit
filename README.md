@@ -8,7 +8,7 @@ Este proyecto implementa una solución de **Ingeniería de Datos e Inteligencia 
 
 ## Arquitectura de Datos y Estructura del Proyecto
 
-![Arquitectura del Proyecto](images/Arquitectura_meli_project.png)
+![Arquitectura del Proyecto](img/Arquitectura_meli_project.png)
 
 ### Decisiones Arquitectónicas
 
@@ -92,7 +92,7 @@ VACUUM meli_project.gold.fact_mercado_snapshots RETAIN 7 DAYS;
 
 ## Orquestación en Databricks Workflows
 
-![Pipeline Databricks Workflows](images/Pipeline.png)
+![Pipeline Databricks Workflows](img/Workflow.png)
 
 ## Capa de Consumo y Visualización en Power BI
 
