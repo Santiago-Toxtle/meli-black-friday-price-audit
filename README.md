@@ -41,7 +41,7 @@ meli-black-friday-price-audit/
 ├── Dashboards/
 │   ├── Dashboard_pag1.png
 │   └── Dashboard_pag2.png
-├── images/
+├── img/
 │   ├── Arquitectura_meli_project.png
 │   └── Pipeline.png
 └── data/
