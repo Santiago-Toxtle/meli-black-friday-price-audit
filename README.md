@@ -92,7 +92,7 @@ VACUUM meli_project.gold.fact_mercado_snapshots RETAIN 7 DAYS;
 
 ## Orquestación en Databricks Workflows
 
-![Pipeline Databricks Workflows](img/Workflow.png)
+![Pipeline Databricks Workflows](img/Pipeline.png)
 
 ## Capa de Consumo y Visualización en Power BI
 
