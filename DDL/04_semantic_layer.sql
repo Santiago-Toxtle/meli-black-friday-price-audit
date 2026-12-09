@@ -46,7 +46,7 @@ SELECT
     END AS etapa_campana
 FROM meli_project.gold.dim_fecha;
 
--- 3. Vista Dimensión Publicación (con atributos SCD Tipo 2 limpios, sin _row_hash)
+-- 3. Vista Dimensión Publicación
 CREATE OR REPLACE VIEW meli_project.semantic.vw_dim_publicacion AS
 SELECT
     publicacion_sk,
@@ -82,7 +82,7 @@ SELECT
     END AS tipo_vendedor
 FROM meli_project.gold.dim_vendedor;
 
--- 5. Vista Tabla de Hechos (sin metadatos técnicos _batch_id ni _ingestion_timestamp)
+-- 5. Vista Tabla de Hechos
 CREATE OR REPLACE VIEW meli_project.semantic.vw_fact_mercado_snapshots AS
 SELECT
     snapshot_id,
