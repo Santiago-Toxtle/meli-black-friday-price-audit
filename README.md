@@ -98,9 +98,9 @@ VACUUM meli_project.gold.fact_mercado_snapshots RETAIN 7 DAYS;
 
 El tablero se conecta a Databricks mediante un **Serverless SQL Warehouse** para analizar en tiempo real los cortes auditados:
 
-![Dashboard Página 1](Dashboards/Dashboard_pag1.png)
+![Dashboard Página 1](Dashboards/meli_project_pages-02.png)
 
-![Dashboard Página 2](Dashboards/Dashboard_pag2.png)
+![Dashboard Página 2](Dashboards/meli_project_pages-02.png)
 
 ### Visuales HTML Dinámicos (`HTML Content` + DAX)
 
