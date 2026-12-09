@@ -82,12 +82,12 @@ if "url_imagen" not in spark.table("meli_project.silver.meli_products_quarantine
 
 # COMMAND ----------
 
-# 1. Lectura de Bronze y filtrado del último lote ingerido
+# Filtrar únicamente el último lote ingerido en Bronze
 df_bronze = spark.read.table("meli_project.bronze.meli_raw_products")
 max_ts = df_bronze.agg(F.max("_ingestion_timestamp")).collect()[0][0]
 df_latest = df_bronze.filter(F.col("_ingestion_timestamp") == F.lit(max_ts))
 
-# 2. Estandarización, limpieza de tipos y extracción de marca
+# Normalización de tipos y extracción de marca desde el título
 patron_marcas = r"(?i)\b(apple|iphone|ipad|macbook|mac mini|samsung|galaxy|xiaomi|redmi|poco|motorola|moto|lenovo|hp|asus|dell|acer|huawei|honor|realme|oppo|vivo|redmagic|garmin|amazfit|sony|lg|msi|gigabyte|benq)\b"
 
 df_parsed = (
@@ -155,7 +155,7 @@ df_staged = (
 
 # COMMAND ----------
 
-# 4. Idempotencia mediante DeltaTable API
+# Idempotencia eliminando registros previos del mismo batch_id
 batch_ids = [row["_batch_id"] for row in df_staged.select("_batch_id").distinct().collect()]
 
 if batch_ids:
@@ -163,7 +163,7 @@ if batch_ids:
     DeltaTable.forName(spark, "meli_project.silver.meli_products_clean").delete(condicion_borrado)
     DeltaTable.forName(spark, "meli_project.silver.meli_products_quarantine").delete(condicion_borrado)
 
-# 5. Separar registros
+# 5. Clasificación hacia tabla limpia o cuarentena según reglas de calidad
 columnas_base = [
     "id_publicacion", "sku_catalogo", "categoria_busqueda", "titulo", "marca",
     "precio_actual", "precio_anterior", "descuento_pct_anunciado", "moneda",
@@ -193,7 +193,7 @@ df_quarantine.write.format("delta").mode("append").saveAsTable("meli_project.sil
 
 df_staged.unpersist()
 
-# 6. Rellena url_imagen
+# 6. Completar url_imagen cuando venga null
 spark.sql("""
 MERGE INTO meli_project.silver.meli_products_clean AS tgt
 USING (
